@@ -1,5 +1,1 @@
-[
-  { "name": "1-start.jpg", "query": "?shot=start&seed=1" },
-  { "name": "2-play.jpg", "query": "?shot=play&seed=1" },
-  { "name": "3-end.jpg", "query": "?shot=end&seed=1" }
-]
+[{"name":"1-progression.jpg","query":"?shot=progression"},{"name":"2-signature.jpg","query":"?shot=signature"},{"name":"3-decision.jpg","query":"?shot=decision"},{"name":"4-hero.jpg","query":"?shot=hero"}]

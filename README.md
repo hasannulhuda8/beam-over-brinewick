@@ -35,7 +35,7 @@ faster beam`
 - Mouse, or arrows + Enter; H flare, P pause, R restart
 - Synthesized sound; fully offline, no network requests
 
-Screenshots: hero is the beam mid-sweep with two markers found and four
-left; decision is the beam away with 24 seconds of tide and one lantern
-broken; signature is a flare ringing the hidden lamp difference;
-progression is the three-tool choice between nights.
+Screenshots, in submission order: progression is the three-tool choice
+between nights; signature is a flare ringing the hidden lamp difference;
+decision is the beam away with 24 seconds of tide and one lantern broken;
+hero is the beam mid-sweep with two markers found and four left.
